@@ -57,7 +57,7 @@ export default {
         core: "core@http://localhost:3000/coreEntry.js",
       },
       exposes: {
-        "./Home": "./src/components/Home",
+        "./Home": "./src/Home",
       },
       shared: {
         react: { eager: true, singleton: true, requiredVersion: false },
